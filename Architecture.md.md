@@ -188,7 +188,7 @@ USE_CLAUDE_FOR_STEP3=false python z_axis_translate.py --config config.yaml
 }
 </code></pre>
 <hr>
-<p><em>See also: <a href="https://claude.ai/chat/Persona-Schema-v3">Persona Schema v3.0</a> for YAML specification</em></p></body></html># Architecture
+<p><em>See also: <a href="https://claude.ai/chat/Persona-Schema-v3.md">Persona Schema v3.0</a> for YAML specification</em></p></body></html># Architecture
 
 ## System Overview
 
@@ -417,4 +417,4 @@ New in v3.0 — detailed z-axis scoring:
 
 ---
 
-*See also: [[Persona Schema v3.0](https://claude.ai/chat/Persona-Schema-v3)](Persona-Schema-v3) for YAML specification*
+*See also: [[Persona Schema v3.0](https://claude.ai/chat/Persona-Schema-v3.md)](Persona-Schema-v3.md) for YAML specification*
