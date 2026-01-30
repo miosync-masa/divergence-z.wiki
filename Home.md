@@ -11,9 +11,9 @@ Z-Axis translation: "What did they <em>do</em> by saying it?"</p>
 <ul>
 <li>📋 <a href="https://claude.ai/chat/Release-Notes">Release Notes</a> — Version history</li>
 <li>🏗️ <a href="https://claude.ai/chat/Architecture">Architecture</a> — System design</li>
-<li>📐 <a href="https://claude.ai/chat/Persona-Schema-v3">Persona Schema v3.0</a> — YAML specification</li>
-<li>🤖 <a href="https://claude.ai/chat/Model-Comparison">Model Comparison</a> — Opus vs GPT-5.2</li>
-<li>🎭 <a href="https://claude.ai/chat/Translation-Examples">Translation Examples</a> — Famous scenes</li>
+<li>📐 <a href="https://github.com/miosync-masa/divergence-z/tree/main/divergence_z/personas">Persona Schema v3.0</a> — YAML specification</li>
+<li>🤖 <a href="https://github.com/miosync-masa/divergence-z/blob/main/divergence_z/README.md">Model Comparison</a> — Opus vs GPT-5.2</li>
+<li>🎭 <a href="https://github.com/miosync-masa/divergence-z/tree/main/Result">Translation Examples</a> — Famous scenes</li>
 <li>🔬 <a href="https://claude.ai/chat/Research-Notes">Research Notes</a> — Discoveries and insights</li>
 </ul>
 <h2>Current Version: v3.0</h2>
