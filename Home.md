@@ -9,12 +9,12 @@
 Z-Axis translation: "What did they <em>do</em> by saying it?"</p>
 <h2>Quick Links</h2>
 <ul>
-<li>📋 <a href="https://claude.ai/chat/Release-Notes">Release Notes</a> — Version history</li>
-<li>🏗️ <a href="https://claude.ai/chat/Architecture">Architecture</a> — System design</li>
-<li>📐 <a href="https://github.com/miosync-masa/divergence-z/tree/main/divergence_z/personas">Persona Schema v3.0</a> — YAML specification</li>
-<li>🤖 <a href="https://github.com/miosync-masa/divergence-z/blob/main/divergence_z/README.md">Model Comparison</a> — Opus vs GPT-5.2</li>
-<li>🎭 <a href="https://github.com/miosync-masa/divergence-z/tree/main/Result">Translation Examples</a> — Famous scenes</li>
-<li>🔬 <a href="https://claude.ai/chat/Research-Notes">Research Notes</a> — Discoveries and insights</li>
+<li>📋 <a href="https://claude.ai/chat/Release-Notes.md">Release Notes</a> — Version history</li>
+<li>🏗️ <a href="https://claude.ai/chat/Architecture.md">Architecture</a> — System design</li>
+<li>📐 <a href="https://claude.ai/chat/Persona-Schema-v3.md">Persona Schema v3.0</a> — YAML specification</li>
+<li>🤖 <a href="https://claude.ai/chat/Model-Comparison.md">Model Comparison</a> — Opus vs GPT-5.2</li>
+<li>🎭 <a href="https://claude.ai/chat/Translation-Examples.md">Translation Examples</a> — Famous scenes</li>
+<li>🔬 <a href="https://claude.ai/chat/Research-Notes.md">Research Notes</a> — Discoveries and insights</li>
 </ul>
 <h2>Current Version: v3.0</h2>
 <h3>Key Features</h3>
@@ -57,12 +57,12 @@ Z-Axis translation: "What did they *do* by saying it?"
 
 ## Quick Links
 
-- 📋 [[Release Notes](https://claude.ai/chat/Release-Notes)](Release-Notes) — Version history
-- 🏗️ [[Architecture](https://claude.ai/chat/Architecture)](Architecture) — System design
-- 📐 [[Persona Schema v3.0](https://claude.ai/chat/Persona-Schema-v3)](Persona-Schema-v3) — YAML specification
-- 🤖 [[Model Comparison](https://claude.ai/chat/Model-Comparison)](Model-Comparison) — Opus vs GPT-5.2
-- 🎭 [[Translation Examples](https://claude.ai/chat/Translation-Examples)](Translation-Examples) — Famous scenes
-- 🔬 [[Research Notes](https://claude.ai/chat/Research-Notes)](Research-Notes) — Discoveries and insights
+- 📋 [[Release Notes](https://claude.ai/chat/Release-Notes.md)](Release-Notes.md) — Version history
+- 🏗️ [[Architecture](https://claude.ai/chat/Architecture.md)](Architecture.md) — System design
+- 📐 [[Persona Schema v3.0](https://claude.ai/chat/Persona-Schema-v3.md)](Persona-Schema-v3.md) — YAML specification
+- 🤖 [[Model Comparison](https://claude.ai/chat/Model-Comparison.md)](Model-Comparison.md) — Opus vs GPT-5.2
+- 🎭 [[Translation Examples](https://claude.ai/chat/Translation-Examples.md)](Translation-Examples.md) — Famous scenes
+- 🔬 [[Research Notes](https://claude.ai/chat/Research-Notes.md)](Research-Notes.md) — Discoveries and insights
 
 ## Current Version: v3.0
 
